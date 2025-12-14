@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Microbial Innovations | Enhanced Oil Recovery</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-green': {
+                DEFAULT: '#2ecc71',
+                dark: '#27ae60',
+              },
+              'brand-navy': {
+                DEFAULT: '#2c3e50',
+                light: '#34495e',
+              },
+              'brand-gray': {
+                light: '#ecf0f1',
+                DEFAULT: '#bdc3c7',
+                dark: '#7f8c8d'
+              }
+            },
+            fontFamily: {
+              sans: ['Open Sans', 'sans-serif'],
+              heading: ['Montserrat', 'sans-serif'],
+            },
+            fontSize: {
+              'h1': '48px',
+              'h2': '36px',
+              'h3': '28px',
+              'body': '16px',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      @keyframes fade-in-down {
+        from { opacity: 0; transform: translateY(-30px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes fade-in-up {
+        from { opacity: 0; transform: translateY(30px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+
+      .animate-fade-in-down { animation: fade-in-down 0.8s cubic-bezier(0.215, 0.610, 0.355, 1.000) forwards; }
+      .animate-fade-in-up { 
+        animation: fade-in-up 0.8s cubic-bezier(0.215, 0.610, 0.355, 1.000) forwards; 
+        opacity: 0; /* Set initial state for JS-driven animations */
+      }
+      
+      /* Styles for scroll-triggered animations */
+      .will-animate {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+      }
+      .is-animated {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      body {
+        font-family: 'Open Sans', sans-serif;
+        color: #2c3e50; /* brand-navy */
+        line-height: 1.7;
+        font-size: 1.125rem; /* 18px */
+        background-image: url('https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2');
+        background-size: cover;
+        background-position: center center;
+        background-attachment: fixed;
+        background-color: #2c3e50; /* Fallback color */
+      }
+      h1, h2, h3, h4, h5, h6 {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 700;
+        color: #2c3e50; /* brand-navy */
+        line-height: 1.2;
+      }
+      h1 { font-size: 2.5rem; } /* 40px */
+      h2 { font-size: 2rem; }   /* 32px */
+      h3 { font-size: 1.5rem; }  /* 24px */
+
+      @media (min-width: 768px) {
+        h1 { font-size: 3rem; }   /* 48px */
+        h2 { font-size: 2.25rem; }/* 36px */
+        h3 { font-size: 1.75rem; }/* 28px */
+      }
+    </style>
+    
+    <!-- SEO: JSON-LD Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Microbial Innovations Inc.",
+      "url": "https://www.microbialinnovations.com",
+      "logo": "https://www.microbialinnovations.com/logo.png",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-800-555-6367",
+        "contactType": "customer service",
+        "email": "info@microbialinnovations.com",
+        "areaServed": ["US", "CA"]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/microbial-innovations"
+      ]
+    }
+    </script>
+
+    <!-- Analytics Placeholder -->
+    <!-- 
+    <script async src="https://www.googletagmanager.com/gtag/js?id=YOUR_GA_ID"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'YOUR_GA_ID');
+    </script>
+    -->
+    
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

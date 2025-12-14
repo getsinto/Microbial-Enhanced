@@ -1,0 +1,14 @@
+{
+  "name": "microbial-innovations-backend",
+  "version": "1.0.0",
+  "description": "Backend server to handle email sending for the contact form.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "resend": "^3.2.0"
+  }
+}
